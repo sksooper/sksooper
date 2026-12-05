@@ -69,11 +69,11 @@ I'm a 19-year-old computer science student in Poland. I like building things, ge
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#46](https://github.com/DENI3401/Dorado/pull/46) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
-2. 💪 Opened PR [#46](https://github.com/DENI3401/Dorado/pull/46) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
-3. 🎉 Merged PR [#45](https://github.com/DENI3401/Dorado/pull/45) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
-4. 🔒 Closed issue [#21](https://github.com/DENI3401/Dorado/issues/21) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
-5. 💪 Opened PR [#45](https://github.com/DENI3401/Dorado/pull/45) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
+1. 🚀 Published release [v1.0.0 — Initial MVP Release](https://github.com/sksooper/echomesh/releases/tag/v1.0.0) in [sksooper/echomesh](https://github.com/sksooper/echomesh)
+2. 🎉 Merged PR [#46](https://github.com/DENI3401/Dorado/pull/46) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
+3. 💪 Opened PR [#46](https://github.com/DENI3401/Dorado/pull/46) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
+4. 🎉 Merged PR [#45](https://github.com/DENI3401/Dorado/pull/45) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
+5. 🔒 Closed issue [#21](https://github.com/DENI3401/Dorado/issues/21) in [DENI3401/Dorado](https://github.com/DENI3401/Dorado)
 <!--END_SECTION:activity-->
 
 ## 📊 GitHub stats
